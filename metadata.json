@@ -1,0 +1,6 @@
+{
+  "name": "UB Serviced Apartment Research",
+  "description": "Market pricing intelligence, district analytics, and live data feed portal for serviced apartments in Ulaanbaatar, Mongolia.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
